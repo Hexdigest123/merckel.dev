@@ -60,7 +60,7 @@
 		"@threlte/extras": "^9.23.1",
 		"cronstrue": "^3.43.0",
 		"diff": "^8.0.4",
-		"dompurify": "^3.4.18",
+		"dompurify": "^3.5.1",
 		"drizzle-orm": "^0.45.4",
 		"gray-matter": "^4.0.3",
 		"gsap": "^3.15.1",
@@ -75,6 +75,7 @@
 	"overrides": {
 		"yaml": "1.10.3",
 		"esbuild": "0.28.2",
-		"cookie": "0.7.2"
+		"cookie": "0.7.2",
+		"cross-spawn": "^7.1.1"
 	}
 }
