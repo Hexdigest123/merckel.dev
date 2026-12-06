@@ -6,17 +6,14 @@ import type { MessageKey } from './messages';
 const PROJECT_DESCRIPTION: Record<string, MessageKey> = {
 	'project-1': 'projectSarayli',
 	'project-2': 'projectAdoptierlieber',
-	'project-3': 'projectServeio',
 	'project-4': 'projectLogiqit',
 	'project-5': 'projectMedMobil',
-	'project-6': 'projectBuendnis',
 	'project-7': 'projectStimberg',
 	'project-8': 'projectMarler',
 	'project-9': 'projectTagespflege',
 	'project-10': 'projectFinke',
 	'project-11': 'projectStarkWerk',
-	'project-12': 'projectMetaMenue',
-	'project-13': 'projectHellmich'
+	'project-12': 'projectMetaMenue'
 };
 
 const PROJECT_TAG: Record<string, MessageKey> = {

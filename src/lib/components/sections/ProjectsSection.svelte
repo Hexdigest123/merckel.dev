@@ -97,7 +97,7 @@
 							src={project.image}
 							alt=""
 							width="1280"
-							height="793"
+							height="800"
 							loading="lazy"
 							decoding="async"
 							class="aspect-[16/10] w-full object-cover object-top"

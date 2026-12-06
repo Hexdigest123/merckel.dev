@@ -88,13 +88,10 @@ export const messages = {
 			'Website für Saraylı Döner in Gladbeck: Online-Bestellung mit Abhol- und Lieferzeiten, Speisekarte, Bewertungen und Standort.',
 		projectAdoptierlieber:
 			'Adoptierlieber verbindet Tierschutzvereine mit Tierliebhabern: Tiere ansehen, anschreiben, adoptieren.',
-		projectServeio:
-			'Bestellplattform für die Gastronomie: Online-Bestellung, Tischservice und Lieferung in einem Ablauf — mit eigenem Logo und eigener Adresse.',
 		projectLogiqit:
 			'LogiQ IT: Websites, Hosting, WordPress, Shopify und individuelle Softwareentwicklung.',
 		projectMedMobil:
 			'Med Mobil / Gesundheitszentrum Landhaus Pantförder: mobiler Pflegedienst und Tagespflege in Recklinghausen.',
-		projectBuendnis: 'Website für das Bündnis Recklinghausen.',
 		projectStimberg:
 			'Website für die Physiotherapie-Praxis Stimberg Physio in Oer-Erkenschwick: Leistungen, Team und Kontakt.',
 		projectMarler:
@@ -107,8 +104,6 @@ export const messages = {
 			'Website für Stark Werk: Resilienz- und Selbstbehauptungstrainings für Kinder, Jugendliche und Pädagogen im Ruhrgebiet.',
 		projectMetaMenue:
 			'Meta Menü: digitale Speiseplanung für Sozialeinrichtungen mit Allergenverwaltung und Bestelllisten.',
-		projectHellmich:
-			'Website für Bedachung Hellmich in Gladbeck: Dacharbeiten, Sanierung und Energieberatung.',
 		tagOrdering: 'Bestellung',
 		carouselPrevious: 'Zurück',
 		carouselNext: 'Weiter',
@@ -222,13 +217,10 @@ export const messages = {
 			'Website for Saraylı Döner in Gladbeck: online ordering with pickup and delivery times, menu, reviews, and location.',
 		projectAdoptierlieber:
 			'Adoptierlieber connects animal welfare associations with animal lovers: browse, enquire, adopt.',
-		projectServeio:
-			'Ordering platform for restaurants: online ordering, table service and delivery in one flow — with your own logo and address.',
 		projectLogiqit:
 			'LogiQ IT: websites, hosting, WordPress, Shopify and custom software development.',
 		projectMedMobil:
 			'Med Mobil / Landhaus Pantförder health center: mobile care and day care in Recklinghausen.',
-		projectBuendnis: 'Website for Bündnis Recklinghausen.',
 		projectStimberg:
 			'Website for the Stimberg Physio physiotherapy practice in Oer-Erkenschwick: services, team, and contact.',
 		projectMarler:
@@ -241,8 +233,6 @@ export const messages = {
 			'Website for Stark Werk: resilience and self-assertion training for children, teenagers, and educators in the Ruhr area.',
 		projectMetaMenue:
 			'Meta Menue: digital meal planning for social institutions with allergen management and order lists.',
-		projectHellmich:
-			'Website for Bedachung Hellmich in Gladbeck: roofing, renovation, and energy consulting.',
 		tagOrdering: 'Ordering',
 		carouselPrevious: 'Previous',
 		carouselNext: 'Next',

@@ -22,16 +22,6 @@ export const projects: Project[] = [
 		featured: true
 	},
 	{
-		id: 'project-3',
-		title: 'Serveio',
-		description:
-			'Bestellplattform für die Gastronomie: Online-Bestellung, Tischservice und Lieferung in einem Ablauf — mit eigenem Logo und eigener Adresse.',
-		tags: ['SvelteKit', 'Bestellung'],
-		image: '/images/projects/serveio-de.webp',
-		url: 'https://serveio.de',
-		featured: true
-	},
-	{
 		id: 'project-4',
 		title: 'LogiQ IT',
 		description:
@@ -52,20 +42,12 @@ export const projects: Project[] = [
 		featured: false
 	},
 	{
-		id: 'project-6',
-		title: 'Bündnis Recklinghausen',
-		description: 'Website für das Bündnis Recklinghausen.',
-		tags: ['SvelteKit'],
-		image: '/images/projects/buendnis-recklinghausen-de.webp',
-		url: 'https://buendnis-recklinghausen.de',
-		featured: false
-	},
-	{
 		id: 'project-7',
 		title: 'Stimberg Physio',
 		description:
 			'Website für die Physiotherapie-Praxis Stimberg Physio in Oer-Erkenschwick: Leistungen, Team und Kontakt.',
 		tags: ['SvelteKit'],
+		image: '/images/projects/stimberg-physio-de.webp',
 		url: 'https://stimberg-physio.de',
 		featured: false
 	},
@@ -117,16 +99,6 @@ export const projects: Project[] = [
 		tags: ['SvelteKit'],
 		image: '/images/projects/meta-menue-de.webp',
 		url: 'https://meta-menue.de',
-		featured: false
-	},
-	{
-		id: 'project-13',
-		title: 'Bedachung Hellmich',
-		description:
-			'Website für Bedachung Hellmich in Gladbeck: Dacharbeiten, Sanierung und Energieberatung.',
-		tags: ['SvelteKit'],
-		image: '/images/projects/bedachung-hellmich-de.webp',
-		url: 'https://bedachung-hellmich.de',
 		featured: false
 	}
 ];
