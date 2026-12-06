@@ -73,7 +73,7 @@
 		"three": "^0.182.0"
 	},
 	"overrides": {
-		"yaml": "1.10.3",
+		"yaml": "$yaml",
 		"esbuild": "0.28.2",
 		"cookie": "0.7.2"
 	}
