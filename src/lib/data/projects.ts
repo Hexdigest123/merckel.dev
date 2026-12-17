@@ -13,9 +13,9 @@ export const projects: Project[] = [
 	},
 	{
 		id: 'project-2',
-		title: 'Adoptierlieber',
+		title: 'Adoptier Lieber',
 		description:
-			'Adoptierlieber verbindet Tierschutzvereine mit Tierliebhabern: Tiere ansehen, anschreiben, adoptieren.',
+			'Tierheime und Tierschutzvereine stellen ihre Tiere mit Fotos vor und vereinbaren im Chat erste Treffen mit Interessierten.',
 		image: '/images/projects/adoptierlieber.webp',
 		tags: ['SvelteKit'],
 		url: 'https://adoptierlieber.de',
@@ -73,12 +73,12 @@ export const projects: Project[] = [
 	},
 	{
 		id: 'project-10',
-		title: 'Elektrotechnik Finke',
+		title: 'Serveio',
 		description:
-			'Website für Elektrotechnik André Finke: Elektroinstallationen, Photovoltaik, Smart Home und 24h-Notfalldienst.',
-		tags: ['SvelteKit'],
-		image: '/images/projects/elektrotechnik-finke-de.webp',
-		url: 'https://elektrotechnik-finke.de',
+			'Mit Serveio nehmen Restaurants Bestellungen online und am Tisch an, schicken sie direkt in die Küche und verfolgen die Lieferung.',
+		tags: ['SvelteKit', 'Bestellung'],
+		image: '/images/projects/serveio.webp',
+		url: 'https://serveio.de',
 		featured: false
 	},
 	{
@@ -99,6 +99,17 @@ export const projects: Project[] = [
 		tags: ['SvelteKit'],
 		image: '/images/projects/meta-menue-de.webp',
 		url: 'https://meta-menue.de',
+		featured: false
+	},
+	{
+		id: 'project-13',
+		title: 'SpongeBob Moves In!',
+		description:
+			'In diesem Community-Remake für Windows und Linux baust du Bikini Bottom offline auf und brätst Krabbenburger für deine Nachbarn.',
+		tags: ['C', 'raylib', 'CMake'],
+		// From docs/town-scenes.jpg in the linked repository.
+		image: '/images/projects/spongebob-moves-in.webp',
+		github: 'https://github.com/Hexdigest123/spongebob-moves-in',
 		featured: false
 	}
 ];

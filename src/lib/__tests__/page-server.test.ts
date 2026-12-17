@@ -29,7 +29,7 @@ describe('page server load - open source data', () => {
 		const fetchMock = vi.fn();
 		vi.stubGlobal('fetch', fetchMock);
 
-		const data = await load();
+		const data = await load({ locals: { locale: 'en' } });
 
 		expect(fetchMock).not.toHaveBeenCalled();
 		expect(data.openSource.source).toBe('fallback');
@@ -45,7 +45,7 @@ describe('page server load - open source data', () => {
 		const fetchMock = vi.fn().mockResolvedValue({ ok: false });
 		vi.stubGlobal('fetch', fetchMock);
 
-		const data = await load();
+		const data = await load({ locals: { locale: 'en' } });
 
 		expect(fetchMock).toHaveBeenCalledTimes(2);
 		expect(data.openSource.source).toBe('fallback');
@@ -78,12 +78,18 @@ describe('page server load - open source data', () => {
 
 		vi.stubGlobal('fetch', fetchMock);
 
-		const first = await load();
-		const second = await load();
+		const first = await load({ locals: { locale: 'en' } });
+		const second = await load({ locals: { locale: 'de' } });
 
 		expect(first.openSource.source).toBe('github');
 		expect(first.openSource.contributions[0].title).toBe('hello-world');
 		expect(second.openSource.source).toBe('github');
+		expect(first.pentestingEntries.map((entry) => entry.title)).toContain(
+			'Supabase misconfiguration on oct7.de'
+		);
+		expect(second.pentestingEntries.map((entry) => entry.title)).toContain(
+			'Supabase-Fehlkonfiguration auf oct7.de'
+		);
 		expect(fetchMock).toHaveBeenCalledTimes(2);
 	});
 });

@@ -21,7 +21,7 @@ export const messages = {
 		home: 'Startseite',
 		present: 'Heute',
 		livePreview: 'Webseite besuchen',
-		sourceCode: 'Quellcode',
+		sourceCode: 'Quellcode auf GitHub',
 		allTools: 'Alle Werkzeuge',
 		searchTools: 'Werkzeuge suchen...',
 		noTools: 'Keine Werkzeuge gefunden für "{query}"',
@@ -30,7 +30,7 @@ export const messages = {
 		readingTime: '{minutes} Min. Lesezeit',
 		previewOf: 'Vorschau von {title}',
 		openPreview: 'Webseite öffnen für {title}',
-		openSourceCode: 'Quellcode öffnen für {title}',
+		openSourceCode: 'Quellcode für {title} auf GitHub öffnen',
 		openGithubProfile: 'GitHub-Profil besuchen',
 		ossPublicRepos: 'Öffentliche Repositories',
 		ossFeaturedProjects: 'Ausgewählte Projekte',
@@ -87,7 +87,7 @@ export const messages = {
 		projectSarayli:
 			'Website für Saraylı Döner in Gladbeck: Online-Bestellung mit Abhol- und Lieferzeiten, Speisekarte, Bewertungen und Standort.',
 		projectAdoptierlieber:
-			'Adoptierlieber verbindet Tierschutzvereine mit Tierliebhabern: Tiere ansehen, anschreiben, adoptieren.',
+			'Tierheime und Tierschutzvereine stellen ihre Tiere mit Fotos vor und vereinbaren im Chat erste Treffen mit Interessierten.',
 		projectLogiqit:
 			'LogiQ IT: Websites, Hosting, WordPress, Shopify und individuelle Softwareentwicklung.',
 		projectMedMobil:
@@ -98,20 +98,18 @@ export const messages = {
 			'Website für das Marler Bestattungshaus: Bestattungen, Tierbestattungen und Vorsorge mit Kostentransparenz.',
 		projectTagespflege:
 			'Website für die Tagespflege im Landhaus Pantförder: Warteliste, Anmeldeformular und Konzept.',
-		projectFinke:
-			'Website für Elektrotechnik André Finke: Elektroinstallationen, Photovoltaik, Smart Home und 24h-Notfalldienst.',
+		projectServeio:
+			'Mit Serveio nehmen Restaurants Bestellungen online und am Tisch an, schicken sie direkt in die Küche und verfolgen die Lieferung.',
 		projectStarkWerk:
 			'Website für Stark Werk: Resilienz- und Selbstbehauptungstrainings für Kinder, Jugendliche und Pädagogen im Ruhrgebiet.',
 		projectMetaMenue:
 			'Meta Menü: digitale Speiseplanung für Sozialeinrichtungen mit Allergenverwaltung und Bestelllisten.',
+		projectSpongeBob:
+			'In diesem Community-Remake für Windows und Linux baust du Bikini Bottom offline auf und brätst Krabbenburger für deine Nachbarn.',
 		tagOrdering: 'Bestellung',
 		carouselPrevious: 'Zurück',
 		carouselNext: 'Weiter',
 		expRoleFounder: 'Geschäftsführer und Softwareentwickler',
-		expRoleCeo: 'Geschäftsführer',
-		expRoleStudent: 'Werkstudent Full-Stack Developer',
-		expSbDigital:
-			'In meiner Funktion bei S&B Digital unterstütze ich die Entwicklung und Bereitstellung von Gastro-Systemen, die Restaurants in ihren Arbeitsablauf integrieren, um Prozesse zu vereinfachen.',
 		expMetaMenue:
 			'Entwicklungs-, Design- und Gründererfahrung durch den Aufbau der Plattform meta-menue, die als Vermittler zwischen Distributoren und Großküchen dient.',
 		expLogiqit:
@@ -151,7 +149,7 @@ export const messages = {
 		home: 'Home',
 		present: 'Present',
 		livePreview: 'Visit Website',
-		sourceCode: 'Source code',
+		sourceCode: 'Source code on GitHub',
 		allTools: 'All tools',
 		searchTools: 'Search tools...',
 		noTools: 'No tools found for "{query}"',
@@ -160,7 +158,7 @@ export const messages = {
 		readingTime: '{minutes} min read',
 		previewOf: 'Preview of {title}',
 		openPreview: 'Visit website for {title}',
-		openSourceCode: 'Open source code for {title}',
+		openSourceCode: 'View source code for {title} on GitHub',
 		openGithubProfile: 'Visit GitHub profile',
 		ossPublicRepos: 'Public repositories',
 		ossFeaturedProjects: 'Featured projects',
@@ -216,7 +214,7 @@ export const messages = {
 		projectSarayli:
 			'Website for Saraylı Döner in Gladbeck: online ordering with pickup and delivery times, menu, reviews, and location.',
 		projectAdoptierlieber:
-			'Adoptierlieber connects animal welfare associations with animal lovers: browse, enquire, adopt.',
+			'Animal shelters and rescue groups post pet profiles with photos and use the built-in chat to arrange visits with potential adopters.',
 		projectLogiqit:
 			'LogiQ IT: websites, hosting, WordPress, Shopify and custom software development.',
 		projectMedMobil:
@@ -227,20 +225,18 @@ export const messages = {
 			'Website for the Marl funeral home: funerals, pet cremations, and pre-planning with transparent pricing.',
 		projectTagespflege:
 			'Website for the Landhaus Pantförder day care: waiting list, registration form, and concept.',
-		projectFinke:
-			'Website for André Finke electrical services: installations, photovoltaics, smart home, and 24h emergency service.',
+		projectServeio:
+			'Serveio lets restaurants take orders online or at the table, send them straight to the kitchen, and track deliveries.',
 		projectStarkWerk:
 			'Website for Stark Werk: resilience and self-assertion training for children, teenagers, and educators in the Ruhr area.',
 		projectMetaMenue:
 			'Meta Menue: digital meal planning for social institutions with allergen management and order lists.',
+		projectSpongeBob:
+			'Build Bikini Bottom offline and grill Krabby Patties for your neighbors in this community remake for Windows and Linux.',
 		tagOrdering: 'Ordering',
 		carouselPrevious: 'Previous',
 		carouselNext: 'Next',
 		expRoleFounder: 'Managing Director and Software Developer',
-		expRoleCeo: 'Managing Director',
-		expRoleStudent: 'Working Student Full-Stack Developer',
-		expSbDigital:
-			'In my role at S&B Digital, I help develop and deploy restaurant systems that integrate into restaurants’ workflows to simplify processes.',
 		expMetaMenue:
 			'Development, design, and founder experience from building the meta-menue platform, an intermediary between distributors and large-scale kitchens.',
 		expLogiqit:

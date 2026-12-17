@@ -33,7 +33,7 @@ describe('page server load - GitHub cache persistence', () => {
 			vi.fn().mockResolvedValueOnce(githubUser).mockResolvedValueOnce(githubRepos)
 		);
 
-		const data = await load();
+		const data = await load({ locals: {} });
 
 		expect(data.openSource.source).toBe('github');
 		expect(cache.setCachedGitHubData).toHaveBeenCalledTimes(1);
@@ -42,7 +42,7 @@ describe('page server load - GitHub cache persistence', () => {
 	it('does not persist fallback data when GitHub is unavailable', async () => {
 		vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: false }));
 
-		const data = await load();
+		const data = await load({ locals: {} });
 
 		expect(data.openSource.source).toBe('fallback');
 		expect(cache.setCachedGitHubData).not.toHaveBeenCalled();
@@ -52,7 +52,7 @@ describe('page server load - GitHub cache persistence', () => {
 		const fetchMock = vi.fn().mockResolvedValueOnce(githubUser).mockResolvedValueOnce(githubRepos);
 		vi.stubGlobal('fetch', fetchMock);
 
-		const [first, second] = await Promise.all([load(), load()]);
+		const [first, second] = await Promise.all([load({ locals: {} }), load({ locals: {} })]);
 
 		expect(fetchMock).toHaveBeenCalledTimes(2);
 		expect(first.openSource).toEqual(second.openSource);

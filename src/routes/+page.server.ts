@@ -189,10 +189,10 @@ function getOpenSourceData(now: number): Promise<OpenSourceData> {
 	return pendingOpenSource;
 }
 
-export const load = async () => {
+export const load = async ({ locals }: { locals: App.Locals }) => {
 	const [openSource, topTools] = await Promise.all([getOpenSourceData(Date.now()), getTopTools(3)]);
 
-	return { openSource, topTools, pentestingEntries: getAllPentestingEntries() };
+	return { openSource, topTools, pentestingEntries: getAllPentestingEntries(locals.locale) };
 };
 
 export function __resetOpenSourceCache() {

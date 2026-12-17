@@ -14,7 +14,7 @@ export const experience: Experience[] = [
 	},
 	{
 		id: 'exp-3',
-		role: 'Werkstudent Full-Stack Developer',
+		role: 'Full-Stack Dev',
 		company: 'NetTrek GmbH',
 		companyUrl: 'https://nettrek.de',
 		startDate: '2025-01',
@@ -22,17 +22,6 @@ export const experience: Experience[] = [
 		description:
 			'Als Softwareentwickler habe ich bei NetTrek unterschiedliche Systeme mitentwickelt, darunter KI-RAG-Plattformen als unternehmensweites Wissenssystem und Knowledge Hubs für die Europäische Kommission.',
 		tags: ['Next.js', 'Angular.js', 'PostgreSQL', 'n8n', 'RAG']
-	},
-	{
-		id: 'exp-0',
-		role: 'Geschäftsführer',
-		company: 'S&B Digital UG',
-		companyUrl: 'https://sb-digital.de',
-		startDate: '2026',
-		endDate: undefined,
-		description:
-			'In meiner Funktion bei S&B Digital unterstütze ich die Entwicklung und Bereitstellung von Gastro-Systemen, die Restaurants in ihren Arbeitsablauf integrieren, um Prozesse zu vereinfachen.',
-		tags: ['Svelte', 'GMP', 'Product Owner']
 	},
 	{
 		id: 'exp-1',
