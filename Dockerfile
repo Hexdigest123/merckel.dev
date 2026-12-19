@@ -1,5 +1,5 @@
 # Stage 1: Install dependencies and build
-FROM oven/bun:1-alpine AS builder
+FROM oven/bun:1.5.0-alpine@sha256:7e147893b5d516a55e86dddb9e2613c9ff255533f43d88ae870f5fc86e897645 AS builder
 WORKDIR /app
 
 COPY package.json bun.lock ./
