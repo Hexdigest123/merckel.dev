@@ -4,6 +4,7 @@ import type { MessageKey } from '$lib/i18n/messages';
 export const HOME_SECTIONS: ReadonlyArray<{ id: string; titleKey: MessageKey }> = [
 	{ id: 'tools', titleKey: 'navTools' },
 	{ id: 'projects', titleKey: 'navProjects' },
+	{ id: 'games', titleKey: 'navGames' },
 	{ id: 'pentests', titleKey: 'navPentests' },
 	{ id: 'experience', titleKey: 'navExperience' },
 	{ id: 'opensource', titleKey: 'navOpenSource' },

@@ -3,6 +3,24 @@
  * All interfaces are exported for use in data files and components
  */
 import type { Pathname } from '$app/types';
+import type { MessageKey } from '$lib/i18n/messages';
+
+export interface GameScreenshot {
+	src: string;
+	altKey: MessageKey;
+}
+
+export interface Game {
+	id: string;
+	title: string;
+	genreKey: MessageKey;
+	platform: string;
+	modeKey: MessageKey;
+	descriptionKey: MessageKey;
+	screenshots: [GameScreenshot, ...GameScreenshot[]];
+	link: { url: string; labelKey: MessageKey };
+	github?: string;
+}
 
 export interface Project {
 	id: string;

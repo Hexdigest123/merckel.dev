@@ -20,6 +20,7 @@ function escapeXml(value: string): string {
 export const GET: RequestHandler = () => {
 	const entries: SitemapEntry[] = [
 		{ path: '/', priority: '1.0' },
+		{ path: '/games', priority: '0.8' },
 		{ path: '/tools', priority: '0.8' },
 		...webTools.map((tool) => ({ path: tool.path, priority: '0.6' })),
 		{ path: '/pentesting', priority: '0.7' },

@@ -1,6 +1,7 @@
 <script lang="ts">
 	import ContactSection from '$lib/components/sections/ContactSection.svelte';
 	import ExperienceSection from '$lib/components/sections/ExperienceSection.svelte';
+	import GamesSection from '$lib/components/sections/GamesSection.svelte';
 	import OpenSourceSection from '$lib/components/sections/OpenSourceSection.svelte';
 	import ProjectsSection from '$lib/components/sections/ProjectsSection.svelte';
 	import SecurityResearchSection from '$lib/components/sections/SecurityResearchSection.svelte';
@@ -60,6 +61,7 @@
 		<div class="space-y-16">
 			<ToolsSection tools={data.topTools ?? []} />
 			<ProjectsSection />
+			<GamesSection />
 			<SecurityResearchSection entries={data.pentestingEntries ?? []} />
 			<ExperienceSection />
 			<OpenSourceSection data={openSourceData} />
